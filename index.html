@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09151d">
+  <title>Keeper Field Guide • Minecraft</title>
+  <meta name="description" content="Look up Keeper crafting recipes, item sources, cooking combinations and skill trees for Minecraft 26.3.">
+  <link rel="icon" href="icons/descent_stone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=DM+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="guide.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a href="#recipes" class="brand"><img src="icons/descent_stone.png" alt="">KEEPER</a>
+    <nav aria-label="Field guide"><a href="#recipes">Recipes</a><a href="#items">Items</a><a href="#cooking">Cooking</a><a href="#skills">Skills</a></nav>
+    <a class="saved" href="#saved"><span aria-hidden="true">★</span> Saved <b id="total">0</b></a>
+  </div></header>
+  <div class="hero"><div class="wrap">
+    <h1>Keeper <em>Field Guide</em></h1>
+    <div class="search"><span aria-hidden="true"></span><input id="search" autocomplete="off" aria-label="Search the entire field guide" placeholder="Search recipes, items, ingredients and talents…"><kbd>/</kbd><button hidden id="clear" aria-label="Clear search">×</button></div>
+  </div></div>
+  <main class="wrap" id="main">
+    <div id="intro"></div>
+    <div id="filters"></div>
+    <div id="results"></div>
+  </main>
+  <footer><div class="wrap">Keeper Skills · Keeper Mobs · Keeper Dimension <span>Minecraft 26.3 · December 2026</span></div></footer>
+  <dialog id="details" aria-labelledby="dialog-title"></dialog>
+  <noscript>Enable JavaScript to browse the field guide.</noscript>
+</body>
+</html>
